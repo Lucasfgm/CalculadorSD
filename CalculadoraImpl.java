@@ -1,8 +1,10 @@
 import java.rmi.RemoteException;
 import java.rmi.server.UnicastRemoteObject;
 
+// O servido implementa as operações.
+
 // 1. A implementação estende UnicastRemoteObject
-// 2. Ela implementa a nossa interface
+// 2. Ela implementa a interface
 public class CalculadoraImpl extends UnicastRemoteObject implements CalculadoraInterface {
 
     // 3. O construtor deve lançar RemoteException

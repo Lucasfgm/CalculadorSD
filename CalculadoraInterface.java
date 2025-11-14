@@ -1,10 +1,14 @@
 import java.rmi.Remote;
 import java.rmi.RemoteException;
 
-// 1. A interface deve estender java.rmi.Remote
+
+//Define os métodos que podem ser chamados remotamente.
+//Cada método lança RemoteException
+
+
 public interface CalculadoraInterface extends Remote {
-    // 2. Cada método que pode ser chamado remotamente
-    //    deve declarar que pode lançar uma RemoteException
+    // Cada método que pode ser chamado remotamente
+    // deve declarar que pode lançar uma RemoteException
     
     public int somar(int a, int b) throws RemoteException;
     

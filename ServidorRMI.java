@@ -1,6 +1,11 @@
 import java.rmi.Naming;
 import java.rmi.registry.LocateRegistry;
 
+// Cria o registro RMI, instancia e publica o objeto remoto.
+
+//Cria e registra o objeto remoto no Registry (CalculadoraService).
+//Fica aguardando chamadas dos clientes.
+
 public class ServidorRMI {
     public static void main(String[] args) {
         try {

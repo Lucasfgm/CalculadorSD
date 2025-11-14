@@ -1,5 +1,9 @@
 import java.rmi.Naming;
 
+//Conecta no Registry com Naming.lookup().
+//Invoca os métodos remotos como se fosse um objeto local.
+//Recebe o resultado calculado pelo servidor.
+
 public class ClienteRMI {
     public static void main(String[] args) {
         try {
@@ -23,8 +27,7 @@ public class ClienteRMI {
             System.out.println("Divisao (20 / 4): " + resultadoDiv);
             
             // Exemplo de exceção
-            // calc.dividir(10, 0); 
-
+            // calc.dividir(10, 0); trata divisão por 0 
         } catch (Exception e) {
             System.err.println("Erro no Cliente RMI: " + e.toString());
             e.printStackTrace();
